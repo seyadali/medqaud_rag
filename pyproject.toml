@@ -1,0 +1,15 @@
+[project]
+name = "medquad-rag"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "datasets>=5.1.0",
+    "fastembed>=0.6.0",
+    "llama-index>=0.14.25",
+    "llama-index-embeddings-ollama>=0.10.0",
+    "llama-index-llms-ollama>=0.11.0",
+    "llama-index-vector-stores-qdrant>=0.10.4",
+    "mlflow>=3.17.2",
+    "python-dotenv>=1.2.4",
+    "qdrant-client>=1.20.0",
+]
